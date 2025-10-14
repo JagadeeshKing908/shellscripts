@@ -13,5 +13,5 @@ mv kubectl /usr/local/bin/kubectl
 aws s3api create-bucket --bucket jagadeesh.mybucket.k8s.local --region us-east-1
 aws s3api put-bucket-versioning --bucket jagadeesh.mybucket.k8s.local --region us-east-1 --versioning-configuration Status=Enabled
 export KOPS_STATE_STORE=s3://jagadeesh.mybucket.k8s.local
-kops create cluster --name jagadeesh.aws.k8s.local --zones us-east-1a,us-east-1b --master-count=1 --master-size t2.medium --master-volume-size=25 --node-count=1 --node-size t2.micro --node-volume-size=18
+kops create cluster --name jagadeesh.aws.k8s.local --zones ap-south-1a,ap-south-1b --master-count=1 --master-size t2.medium --master-volume-size=25 --node-count=1 --node-size t2.micro --node-volume-size=18
 kops update cluster --name jagadeesh.aws.k8s.local --yes --admin
